@@ -32,6 +32,20 @@
       <p>1,892 words in 265 short daily lessons, following on from Arabic Vocabulary for Beginners. Paperback, ebook, and an app for Android and iPhone that speaks each word aloud.</p>
       <div class="sbn-l"><a class="sbn-p" href="https://books2read.com/u/0zYW5l" target="_blank" rel="noopener">All stores</a><a href="https://www.amazon.com/dp/B0HV6213X4" target="_blank" rel="noopener">Amazon</a><a href="https://play.google.com/store/apps/details?id=net.sajidkhan.quranvocabclass" target="_blank" rel="noopener">Android app</a><a href="https://apps.apple.com/app/id6843471395" target="_blank" rel="noopener">iPhone app</a></div>
     </div></div>
+  <div class="sbn-c"><img src="https://www.seemabooks.com/img/covers/juz30-complete.jpg" alt="Cover of Juz 30 Grammar Analysis with Brief Tafseer" width="84" height="126" loading="lazy">
+    <div class="sbn-b"><span class="sbn-n">New book</span>
+      <div class="sbn-t">Juz 30 Grammar Analysis with Brief Tafseer</div>
+      <div class="sbn-s">The complete Para 'Amma: Surah An-Naba' to Surah An-Nas</div>
+      <p>Word-by-word meanings, vocabulary and tarkib for all 37 surahs of Juz 30, with a brief tafseer. Paperback and ebook.</p>
+      <div class="sbn-l"><a class="sbn-p" href="https://www.amazon.com/dp/B0HP8R1YQ5" target="_blank" rel="noopener">Amazon eBook</a><a href="https://www.amazon.com/dp/B0HP8C1TZX" target="_blank" rel="noopener">Amazon Paperback</a><a href="https://play.google.com/store/books/details?id=xDc6EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+    </div></div>
+  <div class="sbn-c"><img src="https://www.seemabooks.com/img/covers/boxset.jpg" alt="Cover of Classical Arabic Grammar Library" width="84" height="126" loading="lazy">
+    <div class="sbn-b"><span class="sbn-n">New box set</span>
+      <div class="sbn-t">Classical Arabic Grammar Library</div>
+      <div class="sbn-s">4 Books in 1</div>
+      <p>Arabic Grammar for Beginners, Nahw Meer, Quran Grammar Summary and Juz 30 Grammar Analysis together in one ebook.</p>
+      <div class="sbn-l"><a class="sbn-p" href="https://www.amazon.com/dp/B0HC8SSQCJ" target="_blank" rel="noopener">Amazon eBook</a><a href="https://play.google.com/store/books/details?id=FDg6EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+    </div></div>
   <div class="sbn-c"><img src="https://www.seemabooks.com/img/covers/nawait.jpg" alt="Cover of Tareekh-un-Nawait" width="84" height="126" loading="lazy">
     <div class="sbn-b"><span class="sbn-n">New book</span>
       <div class="sbn-t">Tareekh-un-Nawait</div>
