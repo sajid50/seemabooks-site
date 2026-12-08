@@ -18,6 +18,20 @@
 </style>
 <div class="sbn-h">New books and apps</div>
 <div class="sbn-g">
+  <div class="sbn-c"><img src="https://www.seemabooks.com/img/covers/vocab-beginners.jpg" alt="Cover of Arabic Vocabulary for Beginners" width="84" height="126" loading="lazy">
+    <div class="sbn-b"><span class="sbn-n">New book and app</span>
+      <div class="sbn-t">Arabic Vocabulary for Beginners</div>
+      <div class="sbn-s">The Most Used Half of the Quran's Words</div>
+      <p>2,328 words in 327 short daily lessons. Every word with its meaning, its root family and an ayah where it is used. Paperback, ebook, and an app for Android and iPhone that speaks each word aloud.</p>
+      <div class="sbn-l"><a class="sbn-p" href="https://books2read.com/u/qzKNR1" target="_blank" rel="noopener">All stores</a><a href="https://www.amazon.com/dp/B0H6M1V8RQ" target="_blank" rel="noopener">Amazon</a><a href="https://play.google.com/store/apps/details?id=net.sajidkhan.quranvocabbeginners" target="_blank" rel="noopener">Android app</a><a href="https://apps.apple.com/app/id6841685775" target="_blank" rel="noopener">iPhone app</a></div>
+    </div></div>
+  <div class="sbn-c"><img src="https://www.seemabooks.com/img/covers/vocab-advanced.jpg" alt="Cover of Arabic Vocabulary Advanced" width="84" height="126" loading="lazy">
+    <div class="sbn-b"><span class="sbn-n">New book and app</span>
+      <div class="sbn-t">Arabic Vocabulary Advanced</div>
+      <div class="sbn-s">The Less Used Half of the Quran's Words</div>
+      <p>1,892 words in 265 short daily lessons, following on from Arabic Vocabulary for Beginners. Paperback, ebook, and an app for Android and iPhone that speaks each word aloud.</p>
+      <div class="sbn-l"><a class="sbn-p" href="https://books2read.com/u/0zYW5l" target="_blank" rel="noopener">All stores</a><a href="https://www.amazon.com/dp/B0HV6213X4" target="_blank" rel="noopener">Amazon</a><a href="https://play.google.com/store/apps/details?id=net.sajidkhan.quranvocabclass" target="_blank" rel="noopener">Android app</a><a href="https://apps.apple.com/app/id6843471395" target="_blank" rel="noopener">iPhone app</a></div>
+    </div></div>
   <div class="sbn-c"><img src="https://www.seemabooks.com/img/covers/nawait.jpg" alt="Cover of Tareekh-un-Nawait" width="84" height="126" loading="lazy">
     <div class="sbn-b"><span class="sbn-n">New book</span>
       <div class="sbn-t">Tareekh-un-Nawait</div>
