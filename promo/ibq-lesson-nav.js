@@ -12,7 +12,7 @@
   };
   /* the app that goes with each series: one card under the Previous/Next box (1 Nov 2026) */
   var APP = {
-    'Arabic Grammar for Beginners': { pkg: 'com.app.arabicgrammarp', ios: '6746101537', name: 'Arabic Grammar for Beginners', d: 'This whole course as a book on your phone, offline. The first 3 chapters are free.' },
+    'Arabic Grammar for Beginners': { pkg: 'com.app.arabicgrammarp', ios: '6746101537', name: 'Arabic Grammar for Beginners', d: 'This whole course as a book on your phone, offline. The first 2 chapters are free.' },
     'Nahw Meer': { pkg: 'com.app.nahwmeerp', ios: '6471644332', name: 'Nahw Meer: An English Guide to Arabic Sentences', d: 'Read the whole of Nahw Meer on your phone, offline. The first 2 chapters are free.' },
     'Sarf and Nahw Summary': { pkg: 'com.app.qgrammarp', ios: '6752818977', name: 'Quran Grammar: Sarf & Nahw', d: 'The whole summary on your phone, offline. The first 2 chapters are free.' },
     'Tafseer Nabaa to Infitaar': { pkg: 'com.app.darsigrammarp', ios: null, name: 'Darsi Grammar: Juz 30 Part 1', d: 'These five surahs word by word, as a book on your phone, offline.' }
